@@ -3,7 +3,7 @@
 
 ## CWA 工程结构
 * Apis
- * CodeAgile.WeChat.WeChatApis<br />封装微信服务器端 api
+ * `CodeAgile.WeChat.WeChatApis` - 封装微信服务器端 api
 * Framework
  * CodeAgile.WeChat.WeChatEntities<br />数据库实体类
  * CodeAgile.WeChat.WeChatFramework<br />基础类库
