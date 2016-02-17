@@ -5,8 +5,8 @@
 * Apis
  * `CodeAgile.WeChat.WeChatApis` - 封装微信服务器端 api
 * Framework
- * CodeAgile.WeChat.WeChatEntities<br />数据库实体类
- * CodeAgile.WeChat.WeChatFramework<br />基础类库
+ * `CodeAgile.WeChat.WeChatEntities` - 数据库实体类
+ * `CodeAgile.WeChat.WeChatFramework` - 基础类库
 * Services
- * CodeAgile.WeChat.WeChatService<br />微信基础服务，刷新 access token
- * CodeAgile.WeChat.WeChatServiceSetup<br />微信基础服务安装程序
+ * `CodeAgile.WeChat.WeChatService` - 微信基础服务，刷新 access token
+ * `CodeAgile.WeChat.WeChatServiceSetup` - 微信基础服务安装程序
